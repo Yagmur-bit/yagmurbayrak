@@ -1,0 +1,28 @@
+p{
+    color: blueviolet;
+}
+
+/* yorum satırı herhangi bir etkisi yok */
+
+body{
+    background-color: black;
+}
+/*yukarıdaki özellikler body i düzenliyor*/
+
+h1{color: rgb(0, 0, 185);
+background-color: rgb(80, 3, 3);
+text-align: center;
+
+}
+
+
+img{
+    width: 20%;
+    height:auto ;
+    border:solid 8px  rgb(80, 3, 3) ;
+    display:block ;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5% ;
+
+}
