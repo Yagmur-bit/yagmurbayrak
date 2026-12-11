@@ -1,0 +1,32 @@
+h1{
+    border-bottom:5px solid rgb(113, 0, 123);
+}
+
+
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    width: 200px;
+    background-color: blueviolet;
+}
+
+
+li a {
+    display: block;
+    color: rgb(0, 0, 0);
+    padding:8px 16px ;
+    text-decoration: none;
+
+}
+
+li a:hover {
+    background-color: rgb(213, 169, 255);
+    color: rgb(0, 117, 78);
+
+
+}
+a.active {
+    background-color: rgb(205, 119, 45);
+    color: azure;
+}
